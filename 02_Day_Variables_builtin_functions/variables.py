@@ -11,7 +11,7 @@ skills = ['HTML', 'CSS', 'JS', 'React', 'Python']
 person_info = {
     'firstname': 'Asabeneh',
     'lastname': 'Yetayeh1',
-    'country': 'Finland',
+    'country': 'Finland ',
     'city': 'Helsinki'
 }
 
